@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Mani Sharma M</title>
+<meta name="description" content="Mani Sharma M — Java Full Stack Developer. B.E. Computer Science and Engineering, Mahendra College of Engineering. Projects in Java, Spring Boot, PostgreSQL and Angular.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Mani Sharma M, back to top"><span class="brand-mark">MS</span><span>Mani Sharma</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path id="menuIcon" d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certificates</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true"><div class="grid"></div><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div></div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <span class="status"><i></i>Open to Java Full Stack fresher &amp; trainee roles</span>
+      <h1>Hi, I'm <span class="grad">Mani Sharma M</span></h1>
+      <p class="role"><span class="floating-word floating-word--role">Java Full Stack Developer</span></p>
+      <p class="tagline">Building <span class="floating-word">Scalable Applications</span> and Turning Ideas into <span class="floating-word floating-word--second">Digital Solutions</span>.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">
+          View My Projects
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" id="resumeBtn" href="#resume">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+          Download Resume
+        </a>
+      </div>
+      <div class="socials">
+        <a class="icon-link js-linkedin" href="#" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <a class="icon-link js-github" href="#" target="_blank" rel="noopener" aria-label="GitHub profile"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .31.21.69.82.57A12 12 0 0 0 12 .3"/></svg></a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="portrait">
+        <div class="portrait-inner" id="portrait">
+          <!-- To add your photo: set CONFIG.photo in the script below to an image URL or data URI -->
+          <div class="portrait-ph" aria-label="Profile photo placeholder"><b>MS</b><span>Photo</span></div>
+        </div>
+        <div class="portrait-badge"><span aria-hidden="true"></span>Java · Full Stack</div>
+      </div>
+      <div class="code-card" aria-label="Code snippet describing Mani Sharma M">
+        <div class="code-head"><i></i><i></i><i></i><span>Developer.java</span></div>
+<pre><span class="a">@Component</span>
+<span class="k">public class</span> <span class="t">Developer</span> {
+  <span class="k">String</span> name  = <span class="s">"Mani Sharma M"</span>;
+  <span class="k">String</span> stack = <span class="s">"Java · Spring Boot · Angular"</span>;
+  <span class="k">String</span> db    = <span class="s">"PostgreSQL"</span>;
+  <span class="c">// learning every day</span>
+}</pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stack-strip" role="region" aria-label="Technology highlights">
+  <div class="wrap stack-strip-inner">
+    <span class="stack-label">RECRUITER SNAPSHOT</span>
+    <div class="stack-marquee" id="stackMarquee">
+      <div class="ticker-track" aria-hidden="true">
+        <div class="ticker-group"><span>Java</span><span>Spring Boot</span><span>REST APIs</span><span>PostgreSQL</span><span>Angular</span><span>TypeScript</span><span>B.E. CSE · 2027</span><span>Codveda Internship</span><span>Open to Fresher / Trainee Roles</span></div>
+        <div class="ticker-group"><span>Java</span><span>Spring Boot</span><span>REST APIs</span><span>PostgreSQL</span><span>Angular</span><span>TypeScript</span><span>B.E. CSE · 2027</span><span>Codveda Internship</span><span>Open to Fresher / Trainee Roles</span></div>
+      </div>
+      <span class="sr-only">Java, Spring Boot, REST APIs, PostgreSQL, Angular, TypeScript, B.E. Computer Science and Engineering expected 2027, Codveda internship, and open to fresher or trainee roles.</span>
+    </div>
+    <button class="ticker-toggle" id="tickerToggle" type="button" aria-label="Pause moving technology highlights" aria-pressed="false" title="Pause animation">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 5v14M16 5v14"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="band" id="about">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">About me</span><h2>Focused on Java full stack. Driven to build useful things.</h2></div>
+    <div class="about">
+      <article class="about-intro">
+        <div class="about-meta"><span><i></i>THE DEVELOPER BEHIND THE CODE</span><span class="about-location">TAMIL NADU, INDIA</span></div>
+        <p class="about-lead">I enjoy bringing the <span class="floating-word floating-word--third">whole product</span> together — from backend logic to a clear interface.</p>
+        <p class="about-description">I'm Mani, a Computer Science and Engineering student at Mahendra College of Engineering, graduating in 2027. My focus is Java full-stack development and practical web applications.</p>
+        <div class="about-tech" aria-label="Core technologies">
+          <span>CORE STACK</span>
+          <ul><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Angular</li></ul>
+        </div>
+        <div class="about-availability">
+          <span class="availability-dot" aria-hidden="true"></span>
+          <div><small>LOOKING FOR</small><strong>Java Full Stack · Fresher / Trainee</strong></div>
+          <a href="#contact" aria-label="Contact Mani Sharma M">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+      </article>
+      <div class="journey" aria-label="Recruiter snapshot">
+        <div class="journey-head"><div><span class="eyebrow">Career snapshot</span><h3>My path so far</h3></div><span class="journey-range">01 — 04</span></div>
+        <div class="journey-list">
+          <article class="journey-item"><span class="journey-node">01</span><div class="journey-copy"><span>FOUNDATION</span><h3>Computer Science &amp; Engineering</h3><p>Mahendra College · Expected 2027</p></div></article>
+          <article class="journey-item"><span class="journey-node">02</span><div class="journey-copy"><span>BUILDING</span><h3>Projects across the stack</h3><p>Banking, task management, authentication, and weather.</p></div></article>
+          <article class="journey-item"><span class="journey-node">03</span><div class="journey-copy"><span>EXPERIENCE</span><h3>Web Development Intern</h3><p>Codveda Technologies · Oct–Nov 2026</p></div></article>
+          <article class="journey-item"><span class="journey-node">04</span><div class="journey-copy"><span>NEXT CHAPTER</span><h3>Ready to contribute</h3><p>Open to Java fresher and trainee opportunities.</p></div></article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="band alt" id="skills">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Technical skills</span><h2>The tools I build with</h2><p>Grouped by layer. Tags show which of my projects use each skill, so you can see it in practice.</p></div>
+    <div class="skills" id="skillsGrid"></div>
+    <div class="skills-key" id="skillsKey"></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="band" id="projects">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Projects</span><h2>Things I've built</h2><p>Applications covering backend logic, databases, authentication and frontend interfaces.</p></div>
+    <div class="project-slider" id="projectSlider" role="region" aria-roledescription="carousel" aria-label="Featured projects">
+      <div class="projects" id="projectsGrid"></div>
+      <div class="slider-controls">
+        <div class="slider-arrows">
+          <button class="slider-arrow" id="projectPrev" type="button" aria-label="Previous project">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          </button>
+          <button class="slider-arrow" id="projectNext" type="button" aria-label="Next project">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+        <div class="slider-dots" id="projectDots" role="group" aria-label="Choose a project slide"></div>
+        <span class="slider-count" id="projectCount" aria-live="polite"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES & OFFER LETTERS -->
+<section class="band alt" id="certifications">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Credentials &amp; offers</span><h2>Certificates and Offer Letters</h2><p>Open a document to view it in a focused preview, then follow its verification or issuer link.</p></div>
+    <div class="credential-groups">
+      <section class="credential-group credential-group--certificates" aria-labelledby="certificatesTitle">
+        <button class="credential-group-toggle" id="certificatesToggle" type="button" aria-expanded="false" aria-controls="certificateItems">
+          <span class="credential-group-title" id="certificatesTitle" role="heading" aria-level="3">Certificates</span>
+          <span class="credential-group-prompt">Tap to explore the certificates</span>
+          <svg class="credential-group-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="credential-items certificate-items" id="certificateItems" hidden>
+      <button class="certificate-card" type="button" data-certificate data-kind="VERIFIED CERTIFICATE" data-title="Power BI Workshop" data-description="Awarded to Mani Sharma M by United Latino Students Association · July 2025" data-image="assets/power-bi-workshop-certificate.png" data-image-alt="Power BI Workshop certificate awarded to Mani Sharma M" data-meta="Credential ID 42" data-proof="https://certx.in/certificate/36a28147-6eed-47a5-8342-e5f926ebba61536684" data-proof-label="Open official verification" aria-haspopup="dialog" aria-controls="certificateModal">
+        <span class="certificate-thumb">
+          <img src="assets/power-bi-workshop-certificate.png" alt="" loading="lazy" width="900" height="600">
+          <span class="certificate-view">View certificate <span aria-hidden="true">↗</span></span>
+        </span>
+        <span class="certificate-info">
+          <span class="certificate-kicker"><span class="certificate-check" aria-hidden="true">✓</span> VERIFIED CERTIFICATE</span>
+          <strong class="certificate-name">Power BI Workshop</strong>
+          <span class="certificate-issuer">United Latino Students Association</span>
+          <span class="certificate-meta"><span>Issued July 2025</span><span>Credential ID 42</span></span>
+        </span>
+        <svg class="certificate-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </button>
+      <button class="certificate-card" type="button" data-certificate data-kind="VERIFIED CERTIFICATE" data-title="RISE Internship - UI/UX Design" data-description="Tamizhan Skills · UI/UX Design internship completed by Mani Sharma M from 01 March 2026 to 31 March 2026." data-image="assets/tamizhan-skills-uiux-certificate.jpeg" data-image-alt="Tamizhan Skills UI/UX Design certificate awarded to Mani Sharma M" data-meta="Intern ID TS-RISE-UIUX-2603095 · Issued 05 April 2026" data-proof="https://www.tamizhanskills.com/" data-proof-label="Visit issuer website" aria-haspopup="dialog" aria-controls="certificateModal">
+        <span class="certificate-thumb">
+          <img src="assets/tamizhan-skills-uiux-certificate.jpeg" alt="" loading="lazy" width="900" height="1273">
+          <span class="certificate-view">View certificate <span aria-hidden="true">↗</span></span>
+        </span>
+        <span class="certificate-info">
+          <span class="certificate-kicker"><span class="certificate-check" aria-hidden="true">✓</span> VERIFIED CERTIFICATE</span>
+          <strong class="certificate-name">RISE Internship - UI/UX Design</strong>
+          <span class="certificate-issuer">Tamizhan Skills</span>
+          <span class="certificate-meta"><span>Completed March 2026</span><span>Intern ID TS-RISE-UIUX-2603095</span></span>
+        </span>
+        <svg class="certificate-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </button>
+      <button class="certificate-card pdf-certificate-card" type="button" data-certificate data-kind="VERIFIED CERTIFICATE" data-format="pdf" data-title="Cloud Computing Engineering Assessment" data-description="Certificate Program in Cloud Computing Engineering (Azure / AWS), successfully cleared by Mani Sharma M." data-image="assets/future-prime-cloud-computing-certificate.pdf" data-image-alt="Future Prime Cloud Computing Engineering certificate PDF" data-meta="Certificate Program in Cloud Computing Engineering (Azure / AWS) · Issued 22 November 2026" data-proof="assets/future-prime-cloud-computing-certificate.pdf" data-proof-label="Open original PDF" data-download="Future-Prime-Cloud-Computing-Certificate.pdf" aria-haspopup="dialog" aria-controls="certificateModal">
+        <span class="certificate-thumb document-thumb">
+          <span class="document-sheet" aria-hidden="true">
+            <span class="document-brand">FUTURE PRIME <small>CERTIFICATE</small></span>
+            <span class="document-title">CLOUD COMPUTING<br>ENGINEERING</span>
+            <span class="document-lines"></span>
+            <span class="document-stamp">ASSESSMENT</span>
+            <span class="document-page">PDF · 3 PAGES</span>
+          </span>
+          <span class="certificate-view">View certificate <span aria-hidden="true">↗</span></span>
+        </span>
+        <span class="certificate-info">
+          <span class="certificate-kicker"><span class="certificate-check" aria-hidden="true">✓</span> VERIFIED CERTIFICATE · PDF</span>
+          <strong class="certificate-name">Cloud Computing Engineering Assessment</strong>
+          <span class="certificate-issuer">Future Prime · Azure / AWS</span>
+          <span class="certificate-meta"><span>Issued 22 November 2026</span><span>3-page PDF</span></span>
+        </span>
+        <svg class="certificate-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </button>
+        </div>
+      </section>
+      <section class="credential-group credential-group--offers" aria-labelledby="offerLettersTitle">
+        <button class="credential-group-toggle" id="offerLettersToggle" type="button" aria-expanded="false" aria-controls="offerLetterItems">
+          <span class="credential-group-title" id="offerLettersTitle" role="heading" aria-level="3">Offer Letters</span>
+          <span class="credential-group-prompt">Tap to explore the letters</span>
+          <svg class="credential-group-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="credential-items offer-letter-items" id="offerLetterItems" hidden>
+      <button class="certificate-card offer-card" type="button" data-certificate data-kind="OFFER LETTER" data-title="Besant Campus Connect Offer Letter" data-description="Offer addressed to Mani Sharma M · B.E. Computer Science · Mahendra College of Engineering" data-image="assets/besant-offer-letter.png" data-image-alt="Besant Campus Connect offer letter addressed to Mani Sharma M" data-meta="Training starts 2027 · Valid until 31 July 2027" data-proof="https://www.besanttechnologies.com/" data-proof-label="Visit issuer website" aria-haspopup="dialog" aria-controls="certificateModal">
+        <span class="certificate-thumb">
+          <img src="assets/besant-offer-letter.png" alt="" loading="lazy" width="768" height="1086">
+          <span class="certificate-view">View offer letter <span aria-hidden="true">↗</span></span>
+        </span>
+        <span class="certificate-info">
+          <span class="certificate-kicker offer-kicker">OFFER LETTER</span>
+          <strong class="certificate-name">Besant Campus Connect</strong>
+          <span class="certificate-issuer">Besant Technologies · 3-month training program</span>
+          <span class="certificate-meta"><span>Training starts 2027</span><span>Valid until 31 July 2027</span></span>
+        </span>
+        <svg class="certificate-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </button>
+      <button class="certificate-card offer-card pdf-offer-card" type="button" data-certificate data-kind="OFFER LETTER" data-format="pdf" data-title="Codveda Technologies Internship Offer Letter" data-description="Internship offer letter addressed to Mani Sharma M from Codveda Technologies." data-image="assets/Mani-Sharma-M.pdf" data-image-alt="Codveda Technologies internship offer letter PDF" data-meta="Original one-page PDF" data-proof="assets/Mani-Sharma-M.pdf" data-proof-label="Download original PDF" aria-haspopup="dialog" aria-controls="certificateModal">
+        <span class="certificate-thumb document-thumb">
+          <span class="document-sheet" aria-hidden="true">
+            <span class="document-brand">CODVEDA <small>TECHNOLOGIES</small></span>
+            <span class="document-title">INTERNSHIP<br>OFFER LETTER</span>
+            <span class="document-lines"></span>
+            <span class="document-stamp">OFFER</span>
+            <span class="document-page">PDF · 1 PAGE</span>
+          </span>
+          <span class="certificate-view">View offer letter <span aria-hidden="true">↗</span></span>
+        </span>
+        <span class="certificate-info">
+          <span class="certificate-kicker offer-kicker">OFFER LETTER · PDF</span>
+          <strong class="certificate-name">Codveda Technologies</strong>
+          <span class="certificate-issuer">Internship offer letter</span>
+          <span class="certificate-meta"><span>Original PDF</span><span>1 page</span></span>
+        </span>
+        <svg class="certificate-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+      </button>
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="band alt" id="experience">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Experience</span><h2>Internship</h2></div>
+    <div class="timeline">
+      <article class="t-item glass">
+        <div class="t-meta">
+          <div><h3>Web Development Intern</h3><div class="t-org">Codveda Technologies</div></div>
+          <time class="t-date" datetime="2026-10-22">22 Oct 2026 – 22 Nov 2026</time>
+        </div>
+        <ul>
+          <li>Gained hands-on, practical experience in web development through project-based tasks.</li>
+          <li>Built web pages and features with HTML, CSS and JavaScript, following a structured, task-by-task workflow.</li>
+          <li>Learned to plan, build and deliver work to deadlines in a professional setting.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION + SOFT SKILLS -->
+<section class="band" id="education">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Education &amp; strengths</span><h2>Where I study, and how I work</h2></div>
+    <div class="two">
+      <article class="edu glass">
+        <span class="edu-deg">Bachelor of Engineering (B.E.)</span>
+        <h3>Computer Science and Engineering</h3>
+        <p>Mahendra College of Engineering</p>
+        <div class="edu-row"><span class="chip">Expected 2027</span><span class="chip">Tamil Nadu, India</span></div>
+      </article>
+      <div class="soft" id="softGrid" aria-label="Soft skills"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="band alt" id="contact">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Contact</span><h2>Let's talk</h2><p>Hiring for a Java or full stack role? I'd be glad to hear from you.</p></div>
+    <div class="contact">
+      <div class="c-list">
+        <div class="c-item"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><div class="c-body"><small>Email</small><a id="emailText"></a></div><button class="copy" data-copy="email" type="button">Copy</button></div>
+        <div class="c-item"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div class="c-body"><small>Phone</small><a id="phoneText"></a></div><button class="copy" data-copy="phone" type="button">Copy</button></div>
+        <div class="c-item"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div class="c-body"><small>Location</small><span>Tamil Nadu, India</span></div></div>
+        <div class="c-item"><span class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></span><div class="c-body"><small>LinkedIn</small><a class="js-linkedin js-linkedin-text" href="#" target="_blank" rel="noopener"></a></div></div>
+        <div class="c-item"><span class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .31.21.69.82.57A12 12 0 0 0 12 .3"/></svg></span><div class="c-body"><small>GitHub</small><a class="js-github js-github-text" href="#" target="_blank" rel="noopener"></a></div></div>
+      </div>
+
+      <form class="glass" id="contactForm" novalidate>
+        <div class="row2">
+          <div class="field"><label for="cf-name">Name</label><input id="cf-name" name="name" autocomplete="name" placeholder="Your name"><span class="err"></span></div>
+          <div class="field"><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" autocomplete="email" placeholder="you@company.com"><span class="err"></span></div>
+        </div>
+        <div class="field"><label for="cf-subject">Subject</label><input id="cf-subject" name="subject" placeholder="What's this about?"><span class="err"></span></div>
+        <div class="field"><label for="cf-message">Message</label><textarea id="cf-message" name="message" placeholder="Write your message"></textarea><span class="err"></span></div>
+        <button class="btn btn-primary" type="submit" style="align-self:flex-start">
+          Create email draft
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>
+        </button>
+        <p class="form-note">This creates a draft in your email app; review it and press Send. You can also copy the message below.</p>
+        <div class="result" id="formResult" hidden>
+          <p id="resultText"></p>
+          <pre id="resultBody"></pre>
+          <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-primary btn-sm" id="openEmail" href="#">Open email app</a><button class="btn btn-ghost btn-sm" type="button" id="copyMsg">Copy message</button><button class="btn btn-ghost btn-sm" type="button" data-copy="email">Copy email address</button></div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-id"><b>Mani Sharma M</b><span>Java Full Stack Developer</span></div>
+    <div class="socials">
+      <a class="icon-link js-linkedin" href="#" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+      <a class="icon-link js-github" href="#" target="_blank" rel="noopener" aria-label="GitHub profile"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .31.21.69.82.57A12 12 0 0 0 12 .3"/></svg></a>
+      <a class="icon-link" href="#contact" aria-label="Contact section"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    </div>
+    <p class="f-copy">© <span id="year">2026</span> Mani Sharma M. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<a class="floating-contact" id="floatingContact" href="#contact" aria-hidden="true" tabindex="-1">
+  <span class="floating-dot" aria-hidden="true"></span>
+  <span class="floating-copy"><small>OPEN TO OPPORTUNITIES</small><strong>Let's talk</strong></span>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+</a>
+
+<div class="modal certificate-modal" id="certificateModal" role="dialog" aria-modal="true" aria-labelledby="certificateTitle" aria-describedby="certificateDescription" hidden>
+  <div class="modal-card certificate-modal-card">
+    <div class="certificate-modal-head">
+      <div><span class="certificate-kicker" id="certificateKind"></span><h3 id="certificateTitle"></h3><p id="certificateDescription"></p></div>
+      <button class="certificate-close" id="closeCertificate" type="button" aria-label="Close certificate preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="certificate-preview"><img id="certificateImage" src="assets/power-bi-workshop-certificate.png" alt=""><iframe id="certificateDocument" title="Offer letter PDF preview" src="about:blank" hidden></iframe></div>
+    <div class="certificate-modal-footer"><span id="certificateMeta"></span><a class="btn btn-primary btn-sm" id="certificateProof" href="#" target="_blank" rel="noopener noreferrer"></a></div>
+  </div>
+</div>
+
+<div class="modal" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeTitle" hidden>
+  <div class="modal-card">
+    <h3 id="resumeTitle">Resume</h3>
+    <p>The full PDF resume will be linked here. In the meantime, here's the summary, and my certificates are on LinkedIn.</p>
+    <ul>
+      <li><strong>Mani Sharma M</strong>, Java Full Stack Developer</li>
+      <li>B.E. Computer Science and Engineering, Mahendra College of Engineering (expected 2027)</li>
+      <li>Web Development Intern, Codveda Technologies (Oct–Nov 2026)</li>
+      <li>Java, Spring Boot, JDBC, Hibernate/JPA, REST APIs, PostgreSQL, MySQL, Angular, TypeScript</li>
+    </ul>
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" type="button" id="closeModal">Close</button>
+      <a class="btn btn-primary btn-sm js-linkedin" href="#" target="_blank" rel="noopener">Open LinkedIn</a>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
